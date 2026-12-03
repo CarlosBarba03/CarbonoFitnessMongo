@@ -1,0 +1,132 @@
+{
+  "info": {
+    "_postman_id": "4570fd0d-b1ec-441e-b26f-277b6258997b",
+    "name": "API Gimnasio",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48208415",
+    "_collection_link": "https://go.postman.co/collection/48208415-4570fd0d-b1ec-441e-b26f-277b6258997b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "1. Crear socio",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Luis Pérez\",\r\n  \"telefono\": \"4491234567\",\r\n  \"correo\": \"luis.perez@gmail.com\",\r\n  \"membresia\": \"Mensual\",\r\n  \"precio\": 550,\r\n  \"estado\": \"Activo\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:4000/api/socios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4000",
+          "path": [
+            "api",
+            "socios"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "2. Obtener todos los socios",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/api/socios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4000",
+          "path": [
+            "api",
+            "socios"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "3. Obtener socio por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/api/socios/6b111b8ce009a08d3fe26cb6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4000",
+          "path": [
+            "api",
+            "socios",
+            "6b111b8ce009a08d3fe26cb6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "4. Actualizar socio",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"membresia\": \"Trimestral\",\r\n  \"precio\": 1500,\r\n  \"estado\": \"Activo\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:4000/api/socios/6b111b8ce009a08d3fe26cb6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4000",
+          "path": [
+            "api",
+            "socios",
+            "6b111b8ce009a08d3fe26cb6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "5. Eliminar socio",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/api/socios/6b111b8ce009a08d3fe26cb6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4000",
+          "path": [
+            "api",
+            "socios",
+            "6b111b8ce009a08d3fe26cb6"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
